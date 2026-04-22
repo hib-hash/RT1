@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RT1 — مبرمج</title>
+<meta name="description" content="موقع RT1 الشخصي — مبرمج، صانع، ومجتمع ديسكورد." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">
+      <span class="logo-mark">&lt;/&gt;</span>
+      <span class="logo-text">RT<span class="accent">1</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">عنّي</a>
+      <a href="#skills">المهارات</a>
+      <a href="#article">المقال</a>
+      <a href="#discord">ديسكورد</a>
+    </nav>
+    <a href="#discord" class="nav-cta">انضم للسرفر</a>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <span class="badge">
+          <span class="dot"></span> متاح للمشاريع الجديدة
+        </span>
+
+        <h1 class="hero-title">
+          أهلًا، أنا <span class="gradient-text">RT1</span><br/>
+          مبرمج وصانع <span class="typing">تجارب رقمية</span>
+        </h1>
+
+        <p class="hero-sub">
+          أبني مواقع، تطبيقات، وبوتات ديسكورد بأنظف كود وأجمل تصميم.
+          الكود عندي مو بس وظيفة — هو فن.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#discord" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.369A19.79 19.79 0 0 0 16.558 3.2a.074.074 0 0 0-.079.037c-.34.604-.719 1.39-.984 2.006a18.27 18.27 0 0 0-5.487 0 12.51 12.51 0 0 0-.998-2.006.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 5.171 4.37a.07.07 0 0 0-.032.027C2.533 8.302 1.81 12.13 2.165 15.913a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.105 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.106c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-4.376-.838-8.172-3.548-11.516a.06.06 0 0 0-.031-.028zM8.02 13.61c-1.183 0-2.157-1.085-2.157-2.418 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.956 2.417-2.157 2.417zm7.974 0c-1.183 0-2.157-1.085-2.157-2.418 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.946 2.417-2.157 2.417z"/></svg>
+            انضم لسرفر الديسكورد
+          </a>
+          <a href="#about" class="btn btn-ghost">تعرف عليّ ←</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b>+50</b><span>مشروع منجز</span></div>
+          <div class="stat"><b>+5</b><span>سنوات خبرة</span></div>
+          <div class="stat"><b>+1.2k</b><span>عضو في السرفر</span></div>
+        </div>
+      </div>
+
+      <div class="code-card" aria-hidden="true">
+        <div class="code-bar">
+          <span></span><span></span><span></span>
+          <p>rt1.js</p>
+        </div>
+        <pre><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">'RT1'</span>,
+  <span class="c-prop">role</span>: <span class="c-str">'Full-Stack Dev'</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">'JS'</span>, <span class="c-str">'TS'</span>, <span class="c-str">'Node'</span>, <span class="c-str">'React'</span>],
+  <span class="c-prop">coffee</span>: <span class="c-num">Infinity</span>,
+  <span class="c-prop">build</span>() {
+    <span class="c-key">return</span> <span class="c-str">'🚀 cool stuff'</span>;
+  }
+};</code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <span class="kicker">عنّي</span>
+        <h2>مبرمج بشغف، مصمم بذوق</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="icon-box i-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>تطوير الواجهات</h3>
+          <p>واجهات عصرية متجاوبة بأحدث التقنيات: React، Vue، Tailwind، وأنيميشنات سلسة.</p>
+        </div>
+        <div class="about-card">
+          <div class="icon-box i-2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+          </div>
+          <h3>أنظمة الباك-إند</h3>
+          <p>APIs قوية وقواعد بيانات مرتبة. Node.js، Python، PostgreSQL، وكل ما تحتاجه السيرفرات.</p>
+        </div>
+        <div class="about-card">
+          <div class="icon-box i-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h3>بوتات ديسكورد</h3>
+          <p>بوتات ذكية للسيرفرات: إدارة، ألعاب، موسيقى، وتفاعل مع الذكاء الاصطناعي.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <span class="kicker">المهارات</span>
+        <h2>الأدوات اللي أشتغل فيها</h2>
+      </div>
+      <div class="tags">
+        <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Vue</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">Python</span>
+        <span class="tag">Django</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">Tailwind</span>
+        <span class="tag">Discord.js</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Git</span>
+        <span class="tag">Figma</span>
+      </div>
+    </section>
+
+    <section id="article" class="section">
+      <div class="section-head">
+        <span class="kicker">مقال</span>
+        <h2>ليش صرت مبرمج؟</h2>
+      </div>
+      <article class="article">
+        <p>
+          من صغري وأنا مفتون بالشاشات. كان السؤال يدور في راسي:
+          <em>كيف يشتغل هذا الشي؟</em> أول مرة كتبت فيها سطر كود وطبع
+          <code>"Hello, World"</code> حسّيت كأنني فتحت باب لعالم ما له نهاية.
+        </p>
+        <p>
+          البرمجة بالنسبة لي مو مجرد وظيفة ولا مهارة تقنية. هي طريقة تفكير،
+          وطريقة أحوّل فيها أفكاري إلى أشياء حقيقية يستخدمها الناس. كل
+          مشكلة هي لغز، وكل سطر كود هو خطوة أقرب للحل.
+        </p>
+        <p>
+          اليوم أبني مواقع وتطبيقات وبوتات، وأشارك خبرتي مع مجتمع رهيب
+          من المبرمجين الشباب على ديسكورد. أؤمن إن أحلى شي في هالمجال
+          إن المعرفة تكبر لما تشاركها — مو لما تخبيها.
+        </p>
+        <blockquote>
+          "الكود الجيد يُقرأ مثل القصة الجميلة — واضح، مرتب، وله غاية."
+        </blockquote>
+        <p>
+          إذا كنت بادئ، نصيحتي: لا تستعجل النتائج. تعلم الأساسيات زين،
+          ابن مشاريع صغيرة، اطلب المساعدة، وأهم شي — استمتع بالرحلة.
+        </p>
+      </article>
+    </section>
+
+    <section id="discord" class="section">
+      <div class="discord-card">
+        <div class="discord-glow"></div>
+        <div class="discord-content">
+          <div class="discord-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.369A19.79 19.79 0 0 0 16.558 3.2a.074.074 0 0 0-.079.037c-.34.604-.719 1.39-.984 2.006a18.27 18.27 0 0 0-5.487 0 12.51 12.51 0 0 0-.998-2.006.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 5.171 4.37a.07.07 0 0 0-.032.027C2.533 8.302 1.81 12.13 2.165 15.913a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.105 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.106c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-4.376-.838-8.172-3.548-11.516a.06.06 0 0 0-.031-.028zM8.02 13.61c-1.183 0-2.157-1.085-2.157-2.418 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.956 2.417-2.157 2.417zm7.974 0c-1.183 0-2.157-1.085-2.157-2.418 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.946 2.417-2.157 2.417z"/></svg>
+          </div>
+          <span class="kicker">انضم لمجتمعنا</span>
+          <h2>سرفر الديسكورد</h2>
+          <p class="discord-sub">
+            مجتمع للمبرمجين العرب — نتعلم، نشارك مشاريعنا، نلعب، ونساعد بعض.
+            أهلًا فيك معنا!
+          </p>
+          <a href="https://discord.gg/your-invite-here" target="_blank" rel="noopener" class="btn btn-discord">
+            دخول السرفر الآن
+          </a>
+          <p class="discord-note">
+            <small>* بدّل الرابط من ملف <code>index.html</code> برابط دعوة سرفرك الفعلي.</small>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">RT<span class="accent">1</span></span>
+        <p>صُنع بـ <span class="heart">♥</span> وبكثير قهوة.</p>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      </div>
+      <p class="copy">© 2026 RT1 — كل الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
